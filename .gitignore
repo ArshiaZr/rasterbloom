@@ -1,0 +1,20 @@
+# Build output
+/build/
+
+# nob bootstrap artifacts
+/nob
+/nob.old
+*.old
+
+# Object files / libraries
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+
+# Debug symbols
+*.dSYM/
+
+# macOS
+.DS_Store
